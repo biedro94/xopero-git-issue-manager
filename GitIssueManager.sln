@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{754A4992-DD0E-435E-8041-647C370FC8F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitIssueManager.Core", "src\GitIssueManager.Core\GitIssueManager.Core.csproj", "{7602544F-49C5-469E-8A64-E3792E844785}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitIssueManager.Infrastructure", "src\GitIssueManager.Infrastructure\GitIssueManager.Infrastructure.csproj", "{E942158B-F070-4944-96C0-10A4ABF3EB45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitIssueManager.Api", "src\GitIssueManager.Api\GitIssueManager.Api.csproj", "{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F98DF1C7-630B-46D1-90A2-2C2A78E47D51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitIssueManager.IntegrationTests", "tests\GitIssueManager.IntegrationTests\GitIssueManager.IntegrationTests.csproj", "{769B13BD-092D-411E-A058-5D794AA4047F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7602544F-49C5-469E-8A64-E3792E844785}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7602544F-49C5-469E-8A64-E3792E844785}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7602544F-49C5-469E-8A64-E3792E844785}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7602544F-49C5-469E-8A64-E3792E844785}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E942158B-F070-4944-96C0-10A4ABF3EB45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E942158B-F070-4944-96C0-10A4ABF3EB45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E942158B-F070-4944-96C0-10A4ABF3EB45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E942158B-F070-4944-96C0-10A4ABF3EB45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{769B13BD-092D-411E-A058-5D794AA4047F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{769B13BD-092D-411E-A058-5D794AA4047F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{769B13BD-092D-411E-A058-5D794AA4047F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{769B13BD-092D-411E-A058-5D794AA4047F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7602544F-49C5-469E-8A64-E3792E844785} = {754A4992-DD0E-435E-8041-647C370FC8F1}
+		{E942158B-F070-4944-96C0-10A4ABF3EB45} = {754A4992-DD0E-435E-8041-647C370FC8F1}
+		{1FD78B3D-8AC1-4EE4-98A1-96E12C9488CD} = {754A4992-DD0E-435E-8041-647C370FC8F1}
+		{769B13BD-092D-411E-A058-5D794AA4047F} = {F98DF1C7-630B-46D1-90A2-2C2A78E47D51}
+	EndGlobalSection
+EndGlobal
